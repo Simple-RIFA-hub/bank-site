@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bank Website</title>
+  <link rel="shortcut icon" href="./images/bank-icon-19.png" type="image/x-icon">
+  <link rel="stylesheet" href="./css/main.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body class="bg-primary-color text-fourth-color tracking-wider">
+  <section class="navbar flex justify-between items-center p-6 z-50 fixed w-full top-0  bg-primary-color">
+    <div class="title">
+      <a href="#home">pure<span class="text-tertiary-color">saving...</span></a>
+    </div>
+    <div>
+      <ul class="list-none hidden lg:flex items-center space-x-3 mr-14 text-lg font-poppins capitalize">
+        <li><a href="#home" class="hover:text-tertiary-color duration-200 ease-in">home</a></li>
+        <li><a href="#features" class="hover:text-tertiary-color duration-200 ease-in">features</a></li>
+        <li><a href="#testimonials" class="hover:text-tertiary-color duration-200 ease-in">testimonials</a></li>
+        <li><a href="#pricing" class="hover:text-tertiary-color duration-200 ease-in">pricing</a></li>
+        <li><a href="#blog" class="hover:text-tertiary-color duration-200 ease-in">blog</a></li>
+        <li><a href="#contact" class="hover:text-tertiary-color duration-200 ease-in">contact</a></li>
+
+        <li>
+          <button class="btn">
+            free trial</button>
+        </li>
+      </ul>
+    </div>
+    <div id="open-btn" class="cursor-pointer lg:hidden z-20">
+      <i class="fa-solid fa-bars"></i>
+    </div>
+
+    <!-- mobile-menu -->
+    <div id="mobile-menu" class="bg-primary-color h-[100vh] absolute inset-0 hidden z-10">
+      <ul class="h-full grid place-items-center text-lg font-poppins capitalize py-20 ">
+        <li><a href="#home" id="hlinks" class="hover:text-tertiary-color duration-200 ease-in">home</a></li>
+        <li><a href="#features" id="hlinks" class="hover:text-tertiary-color duration-200 ease-in">features</a>
+        </li>
+        <li><a href="#testimonials" id="hlinks" class="hover:text-tertiary-color duration-200 ease-in">testimonials</a>
+        </li>
+        <li><a href="#pricing" id="hlinks" class="hover:text-tertiary-color duration-200 ease-in">pricing</a>
+        </li>
+        <li><a href="#blog" id="hlinks" class="hover:text-tertiary-color duration-200 ease-in">blog</a></li>
+        <li><a href="#contact" id="hlinks" class="hover:text-tertiary-color duration-200 ease-in">contact</a>
+        </li>
+
+        <li>
+          <button class="btn w-40">
+            free trial</button>
+        </li>
+      </ul>
+    </div>
+  </section>
+  <!-- main-contentent -->
+  <section id="home">
+    <div class="container p-10 mt-20 relative ">
+      <div class="bg-secondary-color w-80 h-80 rounded-full blur-2xl absolute top-0 -left-9 z-[-1]"></div>
+      <div class="bg-tertiary-color w-80 h-80 rounded-full blur-2xl absolute bottom-0 -right-10 z-[-1]"></div>
+
+      <div class="flex flex-col items-center z-30 md:flex-row ">
+        <div class="text-center space-y-3 mb-5  md:text-left md:w-1/2 md:pr-10">
+          <h1 class="title ">awesome app for your financial.</h1>
+          <p class="capitalize font-serif leading-relaxed mb-3">this should be used to tell a story and let
+            your users know a little more about app and it's use,
+            how can benifit them. </p>
+          <button class="btn">download app</button>
+        </div>
+        <div class="w-2/3 md:w-1/2">
+          <img src="./images/hero.png" alt="transaction-img" class="w-full h-auto object-contain">
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+  <!-- features -->
+  <section class="py-20">
+    <div class="container mx-auto px-6">
+      <div class="text-center mx-auto mt-5 mb-5">
+        <h4 class="capitalize text-tertiary-color font-bold md:text-2xl mt-5">our future</h4>
+        <h1 class="title mt-5">easy to manage your all payments by our app</h1>
+      </div>
+
+      <!-- Grid -->
+      <div class="grid sm:grid-cols-1 sm:gap-5 sm:mx-auto md:grid-cols-2 md:gap-5 md:mx-auto">
+
+        <!-- Card 1 -->
+        <div class="group border-2 border-gray-500 p-8 rounded-xl cursor-pointer
+               transition-all duration-500 ease-in-out
+               hover:bg-slate-950 hover:border-tertiary-color
+               hover:-translate-y-2 text-center">
+
+          <div class="mb-4 ">
+            <i class="fa-solid fa-chart-area text-4xl text-tertiary-color
+                   transition-transform duration-500
+                   group-hover:scale-110 group-hover:rotate-3">
+            </i>
+          </div>
+
+          <h1 class="capitalize py-4 text-xl font-semibold">
+            finance snapshot
+          </h1>
+
+          <p class="leading-relaxed text-gray-400">
+            We use an application designed for testing gnose to keep away.
+          </p>
+        </div>
+
+
+
+
+        <!-- Card 2 (optional) -->
+        <div class="group border-2 border-gray-500 p-8 rounded-xl cursor-pointer
+               transition-all duration-500 ease-in-out
+               hover:bg-slate-950 hover:border-tertiary-color
+               hover:-translate-y-2">
+
+          <div class="mb-4 text-center">
+            <i class="fa-solid fa-shield-halved text-4xl text-tertiary-color
+                   transition-transform duration-500
+                   group-hover:scale-110 group-hover:rotate-6">
+            </i>
+          </div>
+
+          <h1 class="capitalize py-4 text-xl font-semibold">
+            secure system
+          </h1>
+
+          <p class="leading-relaxed text-gray-400">
+            We use an application designed for testing gnose to keep away.
+          </p>
+        </div>
+        <!-- Card 3 -->
+        <div class="group border-2 border-gray-500 p-8 rounded-xl cursor-pointer
+               transition-all duration-500 ease-in-out
+               hover:bg-slate-950 hover:border-tertiary-color
+               hover:-translate-y-2">
+
+          <div class="mb-4 text-center">
+            <i class="fa-solid fa-phone text-4xl text-tertiary-color
+                   transition-transform duration-500
+                   group-hover:scale-110 group-hover:-rotate-6 ">
+            </i>
+          </div>
+
+          <h1 class="capitalize py-4 text-xl font-semibold">
+            support 24/7
+          </h1>
+
+          <p class="leading-relaxed text-gray-400">
+            We use an application designed for testing gnose to keep away.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container relative">
+      <div
+        class="bg-secondary-color w-80 h-80 rounded-full blur-2xl absolute top-0 left-0 z-[-1] overflow-hidden lg:left-60">
+      </div>
+      <div class="bg-tertiary-color w-80 h-80 rounded-full blur-3xl absolute bottom-0 right-0 -z-10 lg:right-45"></div>
+      <div class="flex flex-col items-center gap-10 mt-10 p-10">
+        <div class="flex justify-center relative group">
+          <img src="./images/hero1.png" alt="money-back" class="w-full max-w-md sm:max-w-lg lg:max-w-xl
+           transition-all duration-500 ease-out
+           group-hover:scale-110
+           group-hover:-translate-y-6
+           group-hover:z-20
+           relative z-10
+           cursor-pointer">
+        </div>
+
+        <div class="text-center">
+          <h4 class="capitalize text-tertiary-color font-bold md:text-2xl mt-5">saving money</h4>
+          <h1 class="title mt-5">best financing app to save your money</h1>
+          <p class="leading-relaxed mt-5 capitalize">best financing app ever in the world.easy to use and very user
+            friendly for
+            mobile banking.you can control your card easily and send money some one just one click. </p>
+          <button class="btn mt-5">read more</button>
+
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="features" class="bg-primary-color w-full">
+    <div class="container py-20 mx-auto">
+      <div class="text-center mx-auto mt-5 mb-5">
+        <h4 class="capitalize text-tertiary-color font-bold md:text-2xl mt-5">how it works</h4>
+        <h1 class="title mt-5">grow up your money saving</h1>
+      </div>
+      <!-- card1 -->
+      <div class="flex flex-col items-center justify-between space-y-6 md:flex-row md:space-y-0 md:space-x-6">
+        <div class=" p-8  cursor-point text-center">
+          <div
+            class=" bg-gray-900 inline-block px-6 py-3 rounded-lg cursor-pointer hover:bg-tertiary-color ease-in duration-300 ">
+            <p class="relative text-6xl">
+              1
+            </p>
+
+
+          </div>
+
+          <h1 class="capitalize py-4 text-xl font-semibold">
+            install app
+          </h1>
+
+          <p class="leading-relaxed text-white">
+            We use an application designed for testing gnose to keep away.
+          </p>
+        </div>
+
+        <!-- card2 -->
+        <div class=" p-8  cursor-point text-center">
+          <div
+            class=" bg-tertiary-color inline-block px-6 py-3 rounded-lg cursor-pointer hover:bg-gray-900 ease-in duration-300 ">
+            <p class="text-6xl">2</p>
+          </div>
+
+          <h1 class="capitalize py-4 text-xl font-semibold">
+            set up your profile
+          </h1>
+
+          <p class="leading-relaxed text-white">
+            We use an application designed for testing gnose to keep away.
+          </p>
+        </div>
+        <!-- card3 -->
+        <div class=" p-8  cursor-point text-center">
+          <div
+            class="relative bg-gray-900 inline-block px-6 py-3 rounded-lg cursor-pointer hover:bg-tertiary-color ease-in duration-300 ">
+            <p class="text-6xl">3</p>
+          </div>
+
+          <h1 class="capitalize py-4 text-xl font-semibold">
+            enjoying the features
+          </h1>
+
+          <p class="leading-relaxed text-white">
+            We use an application designed for testing gnose to keep away.
+          </p>
+        </div>
+
+
+      </div>
+    </div>
+  </section>
+  <section id="testimonials">
+    <div class="container  py-20 mx-auto">
+      <div class="text-center mx-auto mt-5 mb-5">
+        <h4 class="capitalize text-tertiary-color font-bold md:text-2xl mt-5">user review</h4>
+        <h1 class="title mt-5">what clients say about our app after use it </h1>
+      </div>
+
+      <div class="mt-8">
+        <div class="flex justify-center gap-5 flex-wrap">
+          <img src="./images/img1.avif" alt="Emma Watson"
+            class="h-28 w-28 rounded-full p-1 m-3 cursor-pointer user-pic active-pic" onclick="showReview(event)">
+          <img src="./images/img 2.png" alt="Chris Evans" class="h-28 w-28 rounded-full p-1 m-3 cursor-pointer user-pic"
+            onclick="showReview(event)">
+          <img src="./images/img 3.jfif" alt="Gal gadot" class="h-28 w-28 rounded-full p-1 m-3 cursor-pointer user-pic"
+            onclick="showReview(event)">
+          <img src="./images/img 5.avif" alt="Kim Soo-hyun"
+            class="h-28 w-28 rounded-full p-1 m-3 cursor-pointer user-pic" onclick="showReview(event)">
+          <img src="./images/img 4.jpg" alt="Jena Ortega" class="h-28 w-28 rounded-full p-1 m-3 cursor-pointer user-pic"
+            onclick="showReview(event)">
+        </div>
+        <div class="grid place-items-center text-center m-auto md:w-4/5 min-[40vh] md:mx-auto capitalize">
+          <div class="user-text active-text">
+            <p class="leading-relaxed mt-2 md:text-xl mb-6 font-poppins">"this should be used to tell a story and
+              include any
+              testimonials you might have about your product or
+              service for your clients"!</p>
+            <h5 class="text-tertiary-color font-miniver md:text-xl ">Emma Watson</h5>
+            <p class="mb-1">IOS developer</p>
+          </div>
+          <div class="user-text">
+            <p class="leading-relaxed mt-2 md:text-xl mb-6 font-poppins">"this should be used to tell a story and
+              include any
+              testimonials you might have about your product or
+              service for your clients"!</p>
+            <h5 class="text-tertiary-color font-miniver md:text-xl ">Chris Evans</h5>
+            <p class="mb-1">flutter developer</p>
+          </div>
+          <div class="user-text">
+            <p class="leading-relaxed mt-2 md:text-xl mb-6 font-poppins">"this should be used to tell a story and
+              include any
+              testimonials you might have about your product or
+              service for your clients"!</p>
+            <h5 class="text-tertiary-color font-miniver md:text-xl ">Gal gadot</h5>
+            <p class="mb-1">android developer</p>
+          </div>
+          <div class="user-text">
+            <p class="leading-relaxed mt-2 md:text-xl mb-6 font-poppins">"this should be used to tell a story and
+              include any
+              testimonials you might have about your product or
+              service for your clients"!</p>
+            <h5 class="text-tertiary-color font-miniver md:text-xl ">Kim Soo-hyun</h5>
+            <p class="mb-1">react developer</p>
+          </div>
+          <div class="user-text">
+            <p class="leading-relaxed mt-2 md:text-xl mb-6 font-poppins">"this should be used to tell a story and
+              include any
+              testimonials you might have about your product or
+              service for your clients"!</p>
+            <h5 class="text-tertiary-color font-miniver md:text-xl ">Jena Ortega</h5>
+            <p class="mb-1">angular developer</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="pricing">
+    <div class="container py-20">
+      <div class="text-center mx-auto mt-5 mb-5">
+        <h4 class="capitalize text-tertiary-color font-bold md:text-2xl mt-5">pricing</h4>
+        <h1 class="title mt-5">get in reasonable price</h1>
+      </div>
+
+      <!-- rounded switch -->
+      <div class="mt-5 flex justify-center items-center gap-5 capitalize">
+        <p class="">bill monthly</p>
+        <label class=" cursor-pointer relative inline-block w-20 h-8 rounded-full">
+          <input type="checkbox" id="toggleBtn" class="peer opacity-0 w-0 h-0">
+          <span
+            class="absolute inset-0 bg-slate-950 top-0 bottom-0 left-0 right-0  border-solid  border-gray-400 rounded-full duration-300 before:content-[''] before:absolute before:w-6 before:h-6 before:bottom-1 before:left-1 before:rounded-full before:bg-white before:duration-300 peer-checked:before:translate-x-12 peer-checked:bg-tertiary-color"></span>
+
+        </label>
+        <p>bill annualy</p>
+
+      </div>
+
+      <!-- pricing cards -->
+      <div class="mt-5 grid gap-5 lg:mx-10 md:grid-cols-2 lg:grid-cols-3 capitalize  w-full">
+        <!-- card 1 -->
+        <div class="card relative w-auto h-auto">
+          <!-- front card -->
+          <div id="card_1-front"
+            class="front px-7 py-11 rounded-2xl border-2 border-solid border-gray-500 h-full w-full ">
+            <div class="relative">
+              <p
+                class="text-4xl pl-2 font-bold before:content-['$'] before:absolute before:text-sm before:top-0 before:left-0">
+                20 <span class="text-sm tracking-widest font-normal">/per month</span></p>
+            </div>
+            <div class="py-10">
+              <h3 class="text-xl font-bold pb-3">basic</h3>
+              <p class="leading-relaxed">for beginers who want to scale business globaly</p>
+            </div>
+            <ul class="space-y-4 pb-10">
+              <li>
+                <i class="fa-solid fa-bookmark text-tertiary-color"></i>
+                <span class="pl-4">expense management</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-bookmark text-tertiary-color"></i>
+                <span class="pl-4">instant statistics</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-bookmark text-gray-700"></i>
+                <span class="pl-4">bookmark function</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-bookmark text-gray-700"></i>
+                <span class="pl-4">acounting system</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-bookmark text-gray-700"></i>
+                <span class="pl-4">expense management</span>
+              </li>
+            </ul>
+            <button class="card-btn">get started</button>
+          </div>
+          <!-- back card -->
+          <div id="card_1-back"
+            class="rotate-y-180 back px-7 py-11 rounded-2xl border-2 border-solid border-gray-500 h-full w-full absolute top-0 left-0">
+            <div class="relative">
+              <p
+                class="text-4xl pl-2 font-bold before:content-['$'] before:absolute before:text-sm before:top-0 before:left-0">
+                120 <span class="text-sm tracking-widest font-normal">/per month</span></p>
+            </div>
+            <div class="py-10">
+              <h3 class="text-xl font-bold pb-3">premium</h3>
+              <p class="leading-relaxed">for beginers who want to scale business globaly</p>
+            </div>
+            <ul class="space-y-4 pb-10">
+              <li>
+                <i class="fa-solid fa-bookmark text-tertiary-color"></i>
+                <span class="pl-4">expense management</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-bookmark text-tertiary-color"></i>
+                <span class="pl-4">instant statistics</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-bookmark text-gray-700"></i>
+                <span class="pl-4">bookmark function</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-bookmark text-gray-700"></i>
+                <span class="pl-4">acounting system</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-bookmark text-gray-700"></i>
+                <span class="pl-4">expense management</span>
+              </li>
+            </ul>
+            <button class="card-btn">get started</button>
+
+          </div>
+        </div>
+
+        <!-- card 2 -->
+        <div class="card relative w-auto h-auto">
+          <!-- front card -->
+          <div id="card_2-front"
+            class="front px-7 py-11 rounded-2xl border-2 border-solid border-gray-500 h-full w-full ">
+            <div class="relative">
+              <p
+                class="text-4xl pl-2 font-bold before:content-['$'] before:absolute before:text-sm before:top-0 before:left-0">
+                50 <span class="text-sm tracking-widest font-normal">/per month</span></p>
+            </div>
+            <div class="py-10">
+              <h3 class="text-xl font-bold pb-3">basic</h3>
+              <p class="leading-relaxed">for beginers who want to scale business globaly</p>
+            </div>
+            <ul class="space-y-4 pb-10">
+              <li>
+                <i class="fa-solid fa-bookmark text-tertiary-color"></i>
+                <span class="pl-4">expense management</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-bookmark text-tertiary-color"></i>
+                <span class="pl-4">instant statistics</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-bookmark text-gray-700"></i>
+                <span class="pl-4">bookmark function</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-bookmark text-gray-700"></i>
+                <span class="pl-4">acounting system</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-bookmark text-gray-700"></i>
+                <span class="pl-4">expense management</span>
+              </li>
+            </ul>
+            <button class="card-btn">get started</button>
+          </div>
+          <!-- back card -->
+          <div id="card_2-back"
+            class="rotate-y-180 back px-7 py-11 rounded-2xl border-2 border-solid border-gray-500 h-full w-full absolute top-0 left-0">
+            <div class="relative">
+              <p
+                class="text-4xl pl-2 font-bold before:content-['$'] before:absolute before:text-sm before:top-0 before:left-0">
+                250 <span class="text-sm tracking-widest font-normal">/per month</span></p>
+            </div>
+            <div class="py-10">
+              <h3 class="text-xl font-bold pb-3">premium</h3>
+              <p class="leading-relaxed">for beginers who want to scale business globaly</p>
+            </div>
+            <ul class="space-y-4 pb-10">
+              <li>
+                <i class="fa-solid fa-bookmark text-tertiary-color"></i>
+                <span class="pl-4">expense management</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-bookmark text-tertiary-color"></i>
+                <span class="pl-4">instant statistics</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-bookmark text-gray-700"></i>
+                <span class="pl-4">bookmark function</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-bookmark text-gray-700"></i>
+                <span class="pl-4">acounting system</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-bookmark text-gray-700"></i>
+                <span class="pl-4">expense management</span>
+              </li>
+            </ul>
+            <button class="card-btn">get started</button>
+
+          </div>
+        </div>
+
+        <!-- card3 -->
+        <div class="card relative w-auto h-auto">
+          <!-- front card -->
+          <div id="card_3-front"
+            class="front px-7 py-11 rounded-2xl border-2 border-solid border-gray-500 h-full w-full ">
+            <div class="relative">
+              <p
+                class="text-4xl pl-2 font-bold before:content-['$'] before:absolute before:text-sm before:top-0 before:left-0">
+                70 <span class="text-sm tracking-widest font-normal">/per month</span></p>
+            </div>
+            <div class="py-10">
+              <h3 class="text-xl font-bold pb-3">basic</h3>
+              <p class="leading-relaxed">for beginers who want to scale business globaly</p>
+            </div>
+            <ul class="space-y-4 pb-10">
+              <li>
+                <i class="fa-solid fa-bookmark text-tertiary-color"></i>
+                <span class="pl-4">expense management</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-bookmark text-tertiary-color"></i>
+                <span class="pl-4">instant statistics</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-bookmark text-gray-700"></i>
+                <span class="pl-4">bookmark function</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-bookmark text-gray-700"></i>
+                <span class="pl-4">acounting system</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-bookmark text-gray-700"></i>
+                <span class="pl-4">expense management</span>
+              </li>
+            </ul>
+            <button class="card-btn">get started</button>
+          </div>
+          <!-- back card -->
+          <div id="card_3-back"
+            class="rotate-y-180 back px-7 py-11 rounded-2xl border-2 border-solid border-gray-500 h-full w-full absolute top-0 left-0">
+            <div class="relative">
+              <p
+                class="text-4xl pl-2 font-bold before:content-['$'] before:absolute before:text-sm before:top-0 before:left-0">
+                400 <span class="text-sm tracking-widest font-normal">/per month</span></p>
+            </div>
+            <div class="py-10">
+              <h3 class="text-xl font-bold pb-3">premium</h3>
+              <p class="leading-relaxed">for beginers who want to scale business globaly</p>
+            </div>
+            <ul class="space-y-4 pb-10">
+              <li>
+                <i class="fa-solid fa-bookmark text-tertiary-color"></i>
+                <span class="pl-4">expense management</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-bookmark text-tertiary-color"></i>
+                <span class="pl-4">instant statistics</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-bookmark text-gray-700"></i>
+                <span class="pl-4">bookmark function</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-bookmark text-gray-700"></i>
+                <span class="pl-4">acounting system</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-bookmark text-gray-700"></i>
+                <span class="pl-4">expense management</span>
+              </li>
+            </ul>
+            <button class="card-btn">get started</button>
+
+          </div>
+        </div>
+      </div>
+      <!-------------------- -->
+
+    </div>
+
+  </section>
+  <section id="blog" class="bg-slate-900 w-full ">
+    <div class="container py-20 capitalize">
+      <div class="text-center mx-auto mt-5 mb-5">
+        <h4 class="capitalize text-tertiary-color font-bold md:text-2xl mt-5">innovation and quality improvement</h4>
+        <h1 class="title mt-5">latest updates, solution and company news </h1>
+      </div>
+      <div class="grid gap-5 mt-5 md:grid-cols-2 lg:grid-cols-3 p-3 lg:mx-10">
+        <!-- card1 -->
+        <div>
+          <div class="lg:h-[40vh] rounded-xl scale-100 overflow-hidden ">
+            <img src="./images/reading.jpg" alt="Reading"
+              class="lg:h-full w-full hover:scale-125 transition duration-200 ease-in-out">
+          </div>
+          <div>
+            <div class="flex gap-5 items-center py-5">
+              <p>20 august 2025</p>
+              <p>1 min read</p>
+            </div>
+            <a href="#blog" class="font-bold text-2xl underline hover:text-tertiary-color hover:no-underline">four ways
+              to cheer yourself up on blue monday!</a>
+            <p class="leading-relaxed mt-2">on the second edition of serious business,inc editor jim ledbetter and
+              fusion senior editor salmon debate... </p>
+            <a href="#blog"
+              class="inline-block font-bold hover:text-tertiary-color transition-all duration-300 ease-in-out ">
+              <span class="tracking-wider underline hover:no-underline">read more</span>
+            </a>
+          </div>
+        </div>
+        <!-- card2 -->
+        <div>
+          <div class="lg:h-[40vh] rounded-xl scale-100 overflow-hidden ">
+            <img src="./images/reading2.jfif" alt="Reading"
+              class="lg:h-full w-full hover:scale-125 transition duration-200 ease-in-out">
+          </div>
+          <div>
+            <div class="flex gap-5 items-center py-5">
+              <p>20 august 2025</p>
+              <p>1 min read</p>
+            </div>
+            <a href="#blog" class="font-bold text-2xl underline hover:text-tertiary-color hover:no-underline">how to
+              organaize your budget for maximum productivity?</a>
+            <p class="leading-relaxed mt-2">global provider connected products for consumers, and enterprises world wide
+              supply chain control is everything. </p>
+            <a href="#blog"
+              class="inline-block font-bold hover:text-tertiary-color transition-all duration-300 ease-in-out ">
+              <span class="tracking-wider underline hover:no-underline">read more</span>
+            </a>
+          </div>
+        </div>
+        <!-- card3 -->
+        <div>
+          <div class="lg:h-[40vh] rounded-xl scale-100 overflow-hidden ">
+            <img src="./images/reading3.jfif" alt="Reading"
+              class="lg:h-full w-full hover:scale-125 transition duration-200 ease-in-out">
+          </div>
+          <div>
+            <div class="flex gap-5 items-center py-5">
+              <p>20 august 2025</p>
+              <p>1 min read</p>
+            </div>
+            <a href="#blog" class="font-bold text-2xl underline hover:text-tertiary-color hover:no-underline">should
+              small businesses be entitled to system?</a>
+            <p class="leading-relaxed mt-2">our team provides skilled & experienced managers who know the intricacies of
+              this vertical and focus.. </p>
+            <a href="#blog"
+              class="inline-block font-bold hover:text-tertiary-color transition-all duration-300 ease-in-out ">
+              <span class="tracking-wider underline hover:no-underline">read more</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+  <section id="download-app">
+    <div class="container py-20 capitalize h-[80vh] grid place-items-center">
+      <div class="text-center md:w-2/3 m-auto">
+        <h1 class="title mt-5">download app now and save your money </h1>
+        <p class="leading-relaxed">serving an impressive list of long-term money with experience and expertise in
+          multiple industries</p>
+      </div>
+      <div class="flex flex-col gap-10 mt-5 justify-center items-center md:flex-row">
+        <a href="" class="bg-white h-16 w-44 grid place-items-center rounded-lg hover:opacity-70">
+          <img src="./images/apple.png" alt="app-store" class="h-full  object-contain">
+        </a>
+        <a href="" class="bg-white h-16 w-44 grid place-items-center rounded-lg hover:opacity-70">
+          <img src="./images/google.png" alt="app-store" class="h-full  object-contain">
+        </a>
+      </div>
+    </div>
+
+    </div>
+  </section>
+  <section id="contact">
+    <div class="container py-20">
+      <div class="text-center mx-auto mt-5 mb-5">
+        <h4 class="capitalize text-tertiary-color font-bold md:text-2xl mt-5">have a question</h4>
+        <h1 class="title mt-5">get in touch with us</h1>
+      </div>
+      <form>
+        <div class="w-full m-auto text-center md:w-2/3">
+          <div class="text-gray-900 grid gap-6 mb-6 p-1 md:grid-cols-2">
+            <input type="text"
+              class="bg-gray-50 border-gray-300 border-solid border-2  text-sm rounded-lg block w-full p-3 focus:outline-none focus:border-tertiary-color"
+              placeholder="First Name" required>
+
+            <input type="email"
+              class="bg-gray-50 border-gray-300 border-solid border-2  text-sm rounded-lg block w-full p-3 focus:outline-none focus:border-tertiary-color"
+              placeholder="E-mail" required>
+
+            <input type="number"
+              class="bg-gray-50 border-gray-300 border-solid border-2  text-sm rounded-lg block w-full p-3 focus:outline-none focus:border-tertiary-color"
+              placeholder="Phone" required>
+
+            <input type="text"
+              class="bg-gray-50 border-gray-300 border-solid border-2 text-sm rounded-lg block w-full p-3 focus:outline-none focus:border-tertiary-color"
+              placeholder="Company" required>
+          </div>
+          <textarea rows="4"
+            class="bg-gray-50 border-gray-300 border-solid border-2 text-sm rounded-lg block w-full p-3 focus:outline-none focus:border-tertiary-color"
+            placeholder="Message"></textarea>
+          <button class="btn mt-5">Send Message</button>
+        </div>
+      </form>
+    </div>
+  </section>
+  <section id="footer">
+    <div class="relative bg-slate-950">
+      <div class="container p-10 capitalize">
+        <div class="grid gap-5 md:grid-cols-3 pb-10">
+          <div class="space-y-6">
+            <h4 class="font-bold text-lg">about app</h4>
+            <p class="leading-relaxed">this should be us to tell a story anad include any testimonials you might have
+              about your product or service for your clients</p>
+            <div class="flex gap-5 items-center">
+              <p>follow us</p>
+              <i class="fa-brands fa-facebook-f cursor-pointer hover:bg-tertiary-color duration-300 ease-in-out"></i>
+              <i class="fa-brands fa-instagram cursor-pointer hover:bg-tertiary-color duration-300 ease-in-out"></i>
+              <i class="fa-brands fa-twitter cursor-pointer hover:bg-tertiary-color duration-300 ease-in-out"></i>
+              <i class="fa-brands fa-youtube cursor-pointer hover:bg-tertiary-color duration-300 ease-in-out"></i>
+            </div>
+          </div>
+          <div class="flex justify-between md:justify-between">
+            <div class="space-y-6">
+              <h4 class="font-bold text-lg">quick links</h4>
+              <ul class="space-y-3">
+                <li class="underline hover:no-underline hover:text-tertiary-color"><a href="#">home</a></li>
+                <li class="underline hover:no-underline hover:text-tertiary-color"><a href="#">features</a></li>
+                <li class="underline hover:no-underline hover:text-tertiary-color"><a href="#">testimonials</a></li>
+                <li class="underline hover:no-underline hover:text-tertiary-color"><a href="#">pricing</a></li>
+                <li class="underline hover:no-underline hover:text-tertiary-color"><a href="#">blog</a></li>
+                <li class="underline hover:no-underline hover:text-tertiary-color"><a href="#">contact</a></li>
+
+
+
+              </ul>
+            </div>
+            <div class="space-y-6">
+              <h4 class="font-bold text-lg">help</h4>
+              <ul class="space-y-3">
+                <li class="underline hover:no-underline hover:text-tertiary-color"><a href="#">about us</a></li>
+                <li class="underline hover:no-underline hover:text-tertiary-color"><a href="#">partners</a></li>
+                <li class="underline hover:no-underline hover:text-tertiary-color"><a href="#">career</a></li>
+                <li class="underline hover:no-underline hover:text-tertiary-color"><a href="#">reviews</a></li>
+                <li class="underline hover:no-underline hover:text-tertiary-color"><a href="#">terms & conditions</a>
+                </li>
+                <li class="underline hover:no-underline hover:text-tertiary-color"><a href="#">help</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="space-y-6">
+            <h4 class="font-bold text-lg">newsletter</h4>
+            <p class="leading-relaxed">subscribe with email and loads of news will be sent to you</p>
+            <div class="flex items-center">
+              <input type="text" class="w-3/4 text-gray-500 bg-white p-2 lg:p-3 rounded-l-md focus:outline-none" placeholder="Enter Your E-mail">
+              <button type="submit" class="bg-tertiary-color px-4 py-2 lg:px-5 lg:py-3 rounded-r-md hover:opacity-90">
+               <i class="fa-solid fa-chevron-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="flex justify-center pt-10 border-gray-600">
+          <p>2026 &copy;R4 Coding... All rights reserved</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+
+
+  <script defer src="script.js"></script>
+</body>
+
+</html>
